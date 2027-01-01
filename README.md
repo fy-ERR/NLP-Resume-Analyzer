@@ -103,7 +103,7 @@ python app.py
 
 ---
 
-## 6. Optional: Standalone Classifier Training (`src/classifier.py`)
+~~## 6. Optional: Standalone Classifier Training (`src/classifier.py`)~~
 
 If `src/classifier.py` is included in your code folder:
 1. Download the dataset from Kaggle: `snehaanbhawal/resume-dataset` (`Resume.csv`).
